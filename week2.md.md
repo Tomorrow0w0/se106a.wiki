@@ -1,8 +1,8 @@
 * 上課重點 :
    * UML圖
-   * [軟體過程開發方式RUP](http://blog.csdn.net/tangtang4712/article/details/7470419)
-
-     ![螺旋模型](http://p.blog.csdn.net/images/p_blog_csdn_net/byxdaz/EntryImages/20091016/4.JPG)
+   * [軟體發展的生命週期](http://www.cc.ntu.edu.tw/chinese/epaper/0002/20070920_2011.htm)
+   * RUP螺旋模型
+     ![RUP螺旋模型](https://commons.wikimedia.org/wiki/File:Spiral_model_(Boehm,_1988)_chinese.png)
    * 創建簡易登錄系統
    * 執行檔案 :
      * cd 檔案所在位置，Ex: cd D:\github\se106a\otrak\test
