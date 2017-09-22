@@ -14,3 +14,5 @@
      * git push origin master
    * TDD
    * [Mocha.js](https://mochajs.org/)
+     * npm install --global mocha
+     * 執行命令 mocha
