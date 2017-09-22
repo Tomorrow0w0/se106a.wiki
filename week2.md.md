@@ -1,7 +1,7 @@
 * 上課重點 :
    * UML圖
    * [軟體發展的生命週期](http://www.cc.ntu.edu.tw/chinese/epaper/0002/20070920_2011.htm)
-   * RUP螺旋模型
+
      ![RUP螺旋模型](https://commons.wikimedia.org/wiki/File:Spiral_model_(Boehm,_1988)_chinese.png)
    * 創建簡易登錄系統
    * 執行檔案 :
